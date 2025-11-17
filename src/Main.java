@@ -12,30 +12,26 @@
 
      static void task1() {
         System.out.println("Задача №1");
+        int human;
+        human = 17;
+         if (human >=18) {
+             System.out.println(" Если возраст человека равен " + human + " лет, то он совершеннолетний");
+         }else
+             System.out.println("Он не достиг совершеннолетия, нужно немного подождать");
+         {
+         }
 
-
-        var dog = 8.0;
-        var cat = 3.6;
-        var paper = 763789;
-
-        System.out.println("dog = " + dog);
-        System.out.println("cat = " + cat);
-        System.out.println("paper = " + paper);
         System.out.println("____________________________________________________________");
     }
      static void task2() {
         System.out.println("Задача №2");
 
-        var dog = 8.0;
-        dog = dog + 4;
-        var cat = 3.6;
-        cat = cat + 4;
-        var paper = 763789;
-        paper = paper + 4;
-
-        System.out.println("dog = " + dog);
-        System.out.println("cat = " + cat);
-        System.out.println("paper = " + paper);
+       int temperature = -5 ;
+       if (temperature >= 5) {
+           System.out.println("На улице " + temperature + "  градусов, можно идти без шапки");
+       }else
+           System.out.println("На улице " + temperature + "  градусов, нужно надеть шапку");{
+       }
         System.out.println("___________________________________________________________");
     }
      static void task3() {
