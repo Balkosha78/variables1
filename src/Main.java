@@ -1,5 +1,5 @@
-public class Main {
-    public static void main(String[] args) {
+ class Main {
+    static void main(String[] args) {
         task1();
         task2();
         task3();
@@ -10,7 +10,7 @@ public class Main {
         task8();
     }
 
-    public static void task1() {
+     static void task1() {
         System.out.println("Задача №1");
 
 
@@ -22,13 +22,9 @@ public class Main {
         System.out.println("cat = " + cat);
         System.out.println("paper = " + paper);
         System.out.println("____________________________________________________________");
-
-
     }
-    public static void task2() {
+     static void task2() {
         System.out.println("Задача №2");
-
-
 
         var dog = 8.0;
         dog = dog + 4;
@@ -42,10 +38,8 @@ public class Main {
         System.out.println("paper = " + paper);
         System.out.println("___________________________________________________________");
     }
-    public static void task3() {
+     static void task3() {
         System.out.println("Задача №3");
-
-
 
         var dog = 8.0;
         dog = (dog + 4) - 3.5;
@@ -59,7 +53,7 @@ public class Main {
         System.out.println("paper = " + paper);
         System.out.println("___________________________________________________________");
     }
-    public static void task4() {
+     static void task4() {
         System.out.println("Задача №4");
 
         var friend = 19;
@@ -69,11 +63,8 @@ public class Main {
         friend = friend / 7;
         System.out.println("friend = " + friend);
         System.out.println("____________________________________________________________");
-
-
-
     }
-    public static void task5() {
+     static void task5() {
         System.out.println("Задача №5");
 
         var frog = 3.5;
@@ -86,7 +77,7 @@ public class Main {
         System.out.println("frog = " + frog);
         System.out.println("____________________________________________________________");
     }
-    public static void task6() {
+     static void task6() {
         System.out.println("Задача №6");
 
         var boxerAlexWeight = 78.2;
@@ -99,7 +90,7 @@ public class Main {
         System.out.println("Разница веса между бойцами = " + weightDifference);
         System.out.println("____________________________________________________________");
     }
-    public static void task7() {
+     static void task7() {
         System.out.println("Задача №7");
 
         var boxerAlexWeight = 78.2;
@@ -114,7 +105,7 @@ public class Main {
         System.out.println("Разница веса между бойцами 2 способом= " + weightDifference2);
         System.out.println("____________________________________________________________");
     }
-    public static void task8() {
+     static void task8() {
         System.out.println("Задача №8");
         var totalWorkingHours = 640;
         var hoursPerEmployee = 8;
@@ -124,5 +115,4 @@ public class Main {
         System.out.println("Если в компании работает  " + totalEmploees + " человек, то всего " + totalWorkingHoursEmployees + " часов работы может быть поделено между сотрудниками");
         System.out.println("___________________________________________________________");
     }
-
 }
